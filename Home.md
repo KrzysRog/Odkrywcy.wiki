@@ -1,12 +1,13 @@
 1. Struktura pamięci
 
-**6 strona**
-$0600 - inicjalizacja TIMER2
-$061B - wejście TIMER2
-$0658 - (CMCPROC) procedura obsługi CMC
-$0664 - (CMCINI) procedura inicjalizacji CMC (wektor i wpięcie VBL)
-$06E7 - flaga dla TIMER2
-$06E8-$06FF - ikony maski O2 i skafandrów
+**6 strona**  
+$0600 - inicjalizacja TIMER2  
+$061B - wejście TIMER2  
+$0658 - (CMCPROC) procedura obsługi CMC  
+$0664 - (CMCINI) procedura inicjalizacji CMC (wektor i wpięcie VBL)  
+$067D-$06E6 - WOLNE (69 bajtów)  
+$06E7 - flaga dla TIMER2  
+$06E8-$06FF - ikony maski O2 i skafandrów  
 
 
 **PM256 - początek PMG**  
@@ -27,7 +28,7 @@ PMPL+6 - geologia
 PMPL+7 - zasoby lokalne  
 PMPL+8-PMPL+31 - dane 24 pól planety
 
-PM256+200 - parametry sprzętu i ludzi  
+PM256+200 - stałe parametry sprzętu i ludzi  
 
 PM256+1014 - początek danych fontów  
 
@@ -114,3 +115,81 @@ Przedmiot - 0 (BRAK), 1 (USZKODZONY), 2 (OK)
 | 3  | Tropikalny   |
 | 4  | Pustynny     |
 | 5  | Brak         |
+
+
+3. Procedury  
+
+* Główny program
+
+| Wiersz | Nazwa         |
+|--------|---------------|
+| 1200   | INITGAME      |
+| 1300   | GETNAME       |
+| 1310   | CHAT          |
+| 1330   | PRINTSLOW     |
+| 1340   | INITPMG       |
+| 1360   | OFFPMG        |
+| 1400   | MISSPROTTAB   |
+| 1450   | GETNOSN       |
+| 1480   | GETNOSNTOT    |
+| 1600   | BUILDOBJ      |
+| 1630   | GETWAGA       |
+| 1650   | GETWAGATOT    |
+| 1670   | PRINTPROTSTAT |
+| 1690   | MISSPROT      |
+| 1900   | PRINTPROTROW  |
+| 1960   | PRINTEMPTYCOL |
+| 1980   | PRINTPROTCOL  |
+| 2030   | PRINTCSR      |
+| 2040   | CLRCSR        |
+| 2050   | PRINTPROTROWS |
+| 2070   | PROTSCROLLUP  |
+| 2090   | PROTSCROLLDOWN|
+| 2120   | PROTDET       |
+| 2160   | GETWALKA      |
+| 2180   | GETSZYBK      |
+| 2210   | PLSCREEN      |
+| 2250   | MAPSPRITES    |
+| 2310   | PLTIME        |
+| 2350   | CALCTIME      |
+| 2400   | CALCHUM       |
+| 2430   | RESCONT       |
+| 2760   | TIMEON        |
+| 2850   | WHERETO       |
+| 3040   | ISPRESENT     |
+| 3110   | REVIEW        |
+| 3400   | PLREP         |
+| 3600   | HUM0          |
+| 3950   | STATE         |
+| 4020   | GETSLOW       |
+| 5000   | PLANET        |
+| 5700   | INITPLANETS   |
+| 5900   | STARSCREEN    |
+| 6100   | STARTIME      |
+| 6140   | HEXDIF        |
+| 6230   | STARSPRITES   |
+| 6300   | STIMEON       |
+| 6450   | STREP         |
+| 6600   | SNDPIK        |
+| 6630   | SNDQ          |
+| 6670   | SNDA          |
+| 6700   | SNDROGER      |
+| 6730   | SNDGSTART     |
+| 6900   | DEALDAM       |
+| 10000  | GAME          |
+| 12210  | ENTERLST      |
+| 12255  | SKAFIKO       |
+| 20000  | HEXNET        |
+| 21001  | EVENT         |
+
+
+* Kosmos
+
+ | Wiersz | Nazwa         |
+|--------|---------------|
+| 29000   | STARSCREEN      |
+|29170|STARTIME|
+|29260|STARSPRITES|
+|29350|STIMEON|
+|29590|STREP|
+
