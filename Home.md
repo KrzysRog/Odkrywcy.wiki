@@ -28,7 +28,7 @@ PMPL+6 - geologia
 PMPL+7 - zasoby lokalne  
 PMPL+8-PMPL+31 - dane 24 pól planety
 
-PM256+200 - stałe parametry sprzętu i ludzi  
+PM256+200-PMPL+321 - stałe parametry sprzętu/ludzi, terenu  
 
 PM256+1014 - początek danych fontów  
 
