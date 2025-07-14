@@ -1,4 +1,4 @@
-1. Struktura pamięci
+### 1. Struktura pamięci
 
 **6 strona**  
 $0600 - inicjalizacja TIMER2  
@@ -32,7 +32,7 @@ PM256+200-PMPL+321 - stałe parametry sprzętu/ludzi, terenu
 
 PM256+1014 - początek danych fontów  
 
-2. Stałe
+### 2. Stałe
 
 * Parametry ludzi i sprzętu
 
@@ -117,7 +117,7 @@ Przedmiot - 0 (BRAK), 1 (USZKODZONY), 2 (OK)
 | 5  | Brak         |
 
 
-3. Procedury  
+### 3. Procedury  
 
 * Główny program
 
