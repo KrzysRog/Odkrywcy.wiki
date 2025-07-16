@@ -129,8 +129,8 @@ Przedmiot - 0 (BRAK), 1 (USZKODZONY), 2 (OK)
 
 * Główny program
 
-| Wiersz | Nazwa         |
-|--------|---------------|
+| Wiersz | Nazwa         |Wejście|Wyjście|Opis|
+|--------|---------------|-------|-------|----|
 | 1200   | INITGAME      |
 | 1300   | GETNAME       |
 | 1310   | CHAT          |
@@ -193,8 +193,8 @@ Przedmiot - 0 (BRAK), 1 (USZKODZONY), 2 (OK)
 
 * Kosmos
 
- | Wiersz | Nazwa         |
-|--------|---------------|
+| Wiersz | Nazwa         | Wejście|Wyjście|Opis|  
+|--------|---------------|--------|-------|----|
 | 29000   | STARSCREEN      |
 |29170|STARTIME|
 |29260|STARSPRITES|
