@@ -1,28 +1,28 @@
 ### 1. Struktura pamięci
 
-**6 strona**  
-$0600 - inicjalizacja TIMER2  
-$061B - wejście TIMER2  
-$0658 - (CMCPROC) procedura obsługi CMC  
-$0664 - (CMCINI) procedura inicjalizacji CMC (wektor i wpięcie VBL)  
-$067D-$06E6 - WOLNE (69 bajtów)  
-$06E7 - flaga dla TIMER2  
-$06E8-$06FF - ikony maski O2 i skafandrów  
+* **6 strona**  
+600 - inicjalizacja TIMER2  
+61B - wejście TIMER2  
+658 - (CMCPROC) procedura obsługi CMC  
+664 - (CMCINI) procedura inicjalizacji CMC (wektor i wpięcie VBL)  
+67D-6E6 - WOLNE (69 bajtów)  
+6E7 - flaga dla TIMER2  
+6E8-6FF - ikony maski O2 i skafandrów  
 
 
-**PM256 - początek PMG**  
+* **PM256 - początek PMG**  
 PM256+0 - ilość ludzi/sprzętu  
-PM256+1-PM256+99 - szczegóły ludzi/sprzętu  
+PM256+1-PM256+99 - szczegóły ludzi/sprzętu (maksymalnie 33 jednostki)  
 
-Dla każdej jednostki istnieje 3-bajtowy rekord:  
-ID | LOK | Stan  
+    Dla każdej jednostki istnieje 3-bajtowy rekord:  
+    ID | LOK | Stan  
 
-PM256+100 (PMPL) - początek danych planety  
+* **PM256+100 (PMPL) - początek danych planety**  
 PMPL+0 - COLPF0 (708)  
 PMPL+1 - COLPF2 (710)  
 PMPL+2 - COLPF2 (711)  
 PMPL+3 - tło - COLPF1/COLBAK (709,712)  
-PMPL+4 - COLPM0/1
+PMPL+4 - COLPM0/1  
 PMPL+5 - grawitacja  
 PMPL+6 - atmosfera  
 PMPL+7 - klimat  
@@ -30,9 +30,8 @@ PMPL+8 - geologia
 PMPL+9 - zasoby lokalne  
 PMPL+10 -PMPL+33 - dane 24 pól planety
 
-PM256+200-PMPL+321 - stałe parametry sprzętu/ludzi, terenu  
-
-PM256+1014 - początek danych fontów  
+* **PM256+200-PMPL+321 - stałe parametry sprzętu/ludzi, terenu**  
+PM256+1024 - początek danych fontów  
 
 ### 2. Stałe
 
@@ -42,7 +41,7 @@ PM256+1014 - początek danych fontów
 |----|-------------|-----------|-----------|-----------|-----------|-----------|
 | 1  | DOW         | 3         | 3         | 5         | 5         | 8         |
 | 2  | LEK         | 3         | 2         | 6         | 5         | 6         |
-| 3  | NAM         | 3         | 2         | 6         | 6         | 7         |
+| 3  | NAW         | 3         | 2         | 6         | 6         | 7         |
 | 4  | INŻ         | 3         | 2         | 6         | 6         | 9         |
 | 5  | ZWI         | 3         | 2         | 7         | 6         | 6         |
 | 6  | NAU         | 4         | 2         | 6         | 5         | 6         |
@@ -117,6 +116,13 @@ Przedmiot - 0 (BRAK), 1 (USZKODZONY), 2 (OK)
 | 3  | Tropikalny   |
 | 4  | Pustynny     |
 | 5  | Brak         |
+
+* Geologia  
+
+| Nr | Geologia       |
+|----|--------------|
+| 0  | Nieaktywna    |
+| 1  | Aktywna  |
 
 
 ### 3. Procedury  
