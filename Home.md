@@ -18,15 +18,17 @@ Dla każdej jednostki istnieje 3-bajtowy rekord:
 ID | LOK | Stan  
 
 PM256+100 (PMPL) - początek danych planety  
-PMPL+0 - COLPF0  
-PMPL+1 - COLPF1  
-PMPL+2 - COLPF2  
-PMPL+3 - COLBAK  
-PMPL+4 - grawitacja  
-PMPL+5 - klimat  
-PMPL+6 - geologia  
-PMPL+7 - zasoby lokalne  
-PMPL+8-PMPL+31 - dane 24 pól planety
+PMPL+0 - COLPF0 (708)  
+PMPL+1 - COLPF2 (710)  
+PMPL+2 - COLPF2 (711)  
+PMPL+3 - tło - COLPF1/COLBAK (709,712)  
+PMPL+4 - COLPM0/1
+PMPL+5 - grawitacja  
+PMPL+6 - atmosfera  
+PMPL+7 - klimat  
+PMPL+8 - geologia  
+PMPL+9 - zasoby lokalne  
+PMPL+10 -PMPL+33 - dane 24 pól planety
 
 PM256+200-PMPL+321 - stałe parametry sprzętu/ludzi, terenu  
 
