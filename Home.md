@@ -31,7 +31,8 @@ PMPL+9 - zasoby lokalne
 PMPL+10 -PMPL+33 - dane 24 pól planety
 
 * **PM256+200-PMPL+321 - stałe parametry sprzętu/ludzi, terenu**  
-PM256+1024 - początek danych fontów  
+
+* **PM256+1024 - początek danych fontów**  
 
 ### 2. Stałe
 
