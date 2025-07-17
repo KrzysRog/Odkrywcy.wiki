@@ -28,7 +28,7 @@ PMPL+6 - atmosfera
 PMPL+7 - klimat  
 PMPL+8 - geologia  
 PMPL+9 - zasoby lokalne  
-PMPL+10 -PMPL+33 - dane 24 pól planety
+PMPL+10 - PMPL+33 - dane 24 pól planety
 
 * **PM256+200-PMPL+321 - stałe parametry sprzętu/ludzi, terenu**  
 
@@ -81,12 +81,12 @@ Przedmiot - 0 (BRAK), 1 (USZKODZONY), 2 (OK)
 
 | Nr bitu| Teren       |
 |----|-------------|
-| 1  | Równina     |
-| 2  | Roślinność  |
-| 3  | Góry        |
-| 4  | Budowle     |
-| 5  | Lawa        |
-| 6  | Woda        |
+| 0  | Równina     |
+| 1  | Roślinność  |
+| 2  | Góry        |
+| 3  | Budowle     |
+| 4  | Lawa        |
+| 5  | Woda        |
 
 * Grawitacja
 
