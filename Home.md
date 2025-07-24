@@ -202,3 +202,31 @@ Przedmiot - 0 (BRAK), 1 (USZKODZONY), 2 (OK)
 |29350|STIMEON|
 |29590|STREP|
 
+### 4. Konfiguracja planet
+
+* **planety.lst**
+
+<pre>28900 DATA liczba_na_mapie,liczba_planet_w_puli  
+28901 DATA model_ikonki,kolor_ikonki,nieużywany,nieużywany,ścieżka_do_pliku_z_listingiem_planety  
+28902 DATA ...  
+</pre>
+
+Na przykład:  
+<pre>28900 DATA 3,328901 DATA 0,0,2,000,D:GNC358.LST  
+28902 DATA 1,1,1,000,D:SAHARIA.LST  
+28903 DATA 3,0,2,000,D:FRAKT.LST</pre>
+
+
+Modele ikonek planet:  
+|Numer|Kształt|
+|----|--------------|
+| 0  | mała    |
+| 1  | duża  |
+| 2  | mała z księżycem   |
+| 3  | duża z księżycem     |
+
+|Numer|Kolor|
+|----|----|
+|0|niebieska|
+|1|czerwona|
+
