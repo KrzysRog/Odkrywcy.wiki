@@ -6,3 +6,4 @@
 [saharia.lst](https://htmlpreview.github.io/?https://raw.githubusercontent.com/KrzysRog/Odkrywcy/refs/heads/main/saharia.lst.htm)  
 [frakt.lst](https://htmlpreview.github.io/?https://raw.githubusercontent.com/KrzysRog/Odkrywcy/refs/heads/main/frakt.lst.htm)  
 [gnc358.lst](https://htmlpreview.github.io/?https://raw.githubusercontent.com/KrzysRog/Odkrywcy/refs/heads/main/gnc358.lst.htm)  
+[planety.lst](https://htmlpreview.github.io/?https://raw.githubusercontent.com/KrzysRog/Odkrywcy/refs/heads/main/planety.lst.htm)  
