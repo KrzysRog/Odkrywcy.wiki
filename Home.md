@@ -28,7 +28,7 @@ PMPL+6 - atmosfera
 PMPL+7 - klimat  
 PMPL+8 - geologia  
 PMPL+9 - zasoby lokalne  
-PMPL+10 - PMPL+33 - dane 24 pól planety
+PMPL+10 - PMPL+57 - dane 24 pól planety
 
 * **PM256+200-PMPL+321 - stałe parametry sprzętu/ludzi, terenu**  
 
