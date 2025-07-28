@@ -30,7 +30,9 @@ PMPL+8 - geologia
 PMPL+9 - zasoby lokalne  
 PMPL+10 - PMPL+57 - dane 24 pól planety
 
-* **PM256+200-PMPL+321 - stałe parametry sprzętu/ludzi, terenu**  
+* **PM256+160-PMPL+281 - stałe parametry sprzętu/ludzi, terenu**  
+
+* **PM256+283-PMPL+386 - display lista trybu 7 dla postępu ładowania listingu planet (DL=PM256+283)**  
 
 * **PM256+1024 - początek danych fontów**  
 
