@@ -1,5 +1,19 @@
 ### 1. Struktura pamięci
 
+* **Ogólnie**
+
+Ramtop->A800
+
+| Co       | Gdzie |
+|:----------|:-------|
+| OS       | C000  |
+| FNT      | BC00  |
+| PMB      | B800  |
+| CMCMus   | AFC2  |
+| CMCRep   | A800  |
+
+
+
 * **6 strona**  
 600 - inicjalizacja TIMER2  
 61B - wejście TIMER2  
@@ -36,6 +50,9 @@ PMPL+10 - PMPL+57 - dane 24 pól planety
 
 * **PM256+1024 - początek danych fontów**  
 
+
+
+
 ### 2. Stałe
 
 * Parametry ludzi i sprzętu
@@ -51,7 +68,7 @@ PMPL+10 - PMPL+57 - dane 24 pól planety
 | 7  | ŻOŁ         | 4         | 3         | 7         | 7         | 8         |
 | 8  | SPECBOT     | 7         | 6         | 9         | 3         | 7         |
 | 9  | REKONBOT    | 4         | 4         | 9         | 3         | 5         |
-| 10 | TRANSBOT    | 1         | 2         | 9         | 3         | 5         |
+| 10 | TRANSBOT    | 1         | 2         | 9         | 9         | 5         |
 | 11 | REPBOT      | 2         | 3         | 9         | 3         | 4         |
 | 12 | LASER       | 4         | 8         | 2         |           |           |
 | 13 | PARALIZER   | 5         | 2         | 2         |           |           |
@@ -214,7 +231,8 @@ Przedmiot - 0 (BRAK), 1 (USZKODZONY), 2 (OK)
 </pre>
 
 Na przykład:  
-<pre>28900 DATA 3,328901 DATA 0,0,2,000,D:GNC358.LST  
+<pre>28900 DATA 3,32
+8901 DATA 0,0,2,000,D:GNC358.LST  
 28902 DATA 1,1,1,000,D:SAHARIA.LST  
 28903 DATA 3,0,2,000,D:FRAKT.LST</pre>
 
