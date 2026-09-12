@@ -1,4 +1,4 @@
-## Zdarzenie na planecie
+## Zdarzenia na planecie
 
 | Lp | Nazwa | Wiersz | Warunki | Wpływ | Opis |
 |-------|-------|--------|----------|--------|-------|
@@ -12,6 +12,12 @@
 | 8      |Upadek       |21515        |Graw. ziemska i większa, góry          |Specbot    |       |
 | 9      |Odrzucenie z powierzchni       |21605|Graw. niemal zerowa lub mała i geologia aktywna, forsowny|Robot          |        | 
 | 10      |Pęknięcie lodu       |21715        |Równina, góry, akrtyczny, forsowny          |Rekonbot    |       |
+| 11*     |Uszkodzenie skafandra|        |Atm. brak, trująca          |Inżynier, dodatkowi członkowie ekspedycji |       |
+| 12*      |Dodatkowy odpoczynek       |        |Atm. ziemska, rozrzedzona, klimat pustynny/tropikalny          |    |       |
+| 13*      |Lawina|        |Graw. ziemska i większa,góry, geologia aktywna          |Detektor    |       |
+| 14*      |Piasek w trybach| |Robot, pustynny,           |Inżynier    |       |
 
+\* planowane
 
 ## Zdarzenia w kosmosie
+
