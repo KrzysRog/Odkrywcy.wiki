@@ -14,7 +14,7 @@
 | 10      |Pęknięcie lodu       |21715        |Równina, góry, akrtyczny, forsowny          |Rekonbot    |       |
 | 11*     |Uszkodzenie skafandra|21790        |Atm. brak, trująca          |Inżynier, dodatkowi członkowie ekspedycji |       |
 | 12*      |Dodatkowy odpoczynek       |21830        |Atm. ziemska, rozrzedzona, klimat pustynny/tropikalny          |    |       |
-| 13*      |Lawina|        |Graw. ziemska i większa,góry, geologia aktywna          |Detektor    |       |
+| 13*      |Lawina|21860 |Graw. ziemska i większa,góry, geologia aktywna          |Detektor    |       |
 | 14*      |Piasek w trybach| |Robot, pustynny,           |Inżynier    |       |
 
 \* planowane
