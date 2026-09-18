@@ -15,7 +15,7 @@
 | 11*     |Uszkodzenie skafandra|21790        |Atm. brak, trująca, forsowny          |Inżynier, dodatkowi członkowie ekspedycji |       |
 | 12*      |Dodatkowy odpoczynek       |21830        |Atm. ziemska, rozrzedzona, klimat pustynny/ tropikalny, forsowny          |    |       |
 | 13*      |Lawina|21860 |Graw. ziemska i większa,góry, geologia aktywna, robot, forsowny          |Detektor    |       |
-| 14*      |Piasek w trybach| |Robot, pustynny,           |Inżynier    |       |
+| 14*      |Piasek w trybach| |Robot, pustynny, forsowny          |Inżynier    |       |
 
 \* planowane
 
